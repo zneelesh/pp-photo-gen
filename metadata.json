@@ -1,0 +1,7 @@
+{
+  "name": "Passport Photo Generator",
+  "description": "Upload a photo or use your webcam to generate a 5x7 inch printable sheet of four US passport-sized photos with the correct background and dimensions.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
